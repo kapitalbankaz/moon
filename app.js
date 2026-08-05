@@ -24,12 +24,12 @@ const menuData = [
     emoji: '🍳',
     image: 'images/menu-breakfast.jpg',
     items: [
-      { id: 'sb1', name: 'Blinçik kəsmikli', desc: '2 ədəd, kəsmikli blini', price: 4, img: 'images/menu-breakfast.jpg' },
-      { id: 'sb2', name: 'Qaynadılmış yumurta', desc: '2 ədəd, qaynadılmış yumurta', price: 2, img: 'images/menu-breakfast.jpg' },
-      { id: 'sb3', name: 'Qrenki', desc: '3 ədəd, fransız tostu', price: 3, img: 'images/menu-breakfast.jpg' },
-      { id: 'sb4', name: 'Pankek', desc: '3 ədəd, şirin pancake', price: 5, img: 'images/menu-breakfast.jpg' },
-      { id: 'sb5', name: 'Siqara börəyi', desc: '3 ədəd, xəmirli siqara böreyi', price: 3, img: 'images/menu-breakfast.jpg' },
-      { id: 'sb6', name: 'Əncir mürəbbəsi', desc: 'Ənənəvi əncir mürəbbəsi', price: 2, img: 'images/menu-breakfast.jpg' },
+      { id: 'sb1', name: 'Blinçik kəsmikli', desc: '2 ədəd, kəsmikli blini', price: 4, img: 'images/dolma.jpg' },
+      { id: 'sb2', name: 'Qaynadılmış yumurta', desc: '2 ədəd, qaynadılmış yumurta', price: 2, img: 'images/dolma.jpg' },
+      { id: 'sb3', name: 'Qrenki', desc: '3 ədəd, fransız tostu', price: 3, img: 'images/dolma.jpg' },
+      { id: 'sb4', name: 'Pankek', desc: '3 ədəd, şirin pancake', price: 5, img: 'images/dolma.jpg' },
+      { id: 'sb5', name: 'Siqara börəyi', desc: '3 ədəd, xəmirli siqara böreyi', price: 3, img: 'images/dolma.jpg' },
+      { id: 'sb6', name: 'Əncir mürəbbəsi', desc: 'Ənənəvi əncir mürəbbəsi', price: 2, img: 'images/dolma.jpg' },
     ]
   },
   {
@@ -38,13 +38,13 @@ const menuData = [
     emoji: '🍳',
     image: 'images/menu-hot-breakfast.jpg',
     items: [
-      { id: 'hb1', name: 'Kükü', desc: 'Ənənəvi Azərbaycan kükü yumurtası', price: 5, img: 'images/menu-hot-breakfast.jpg' },
-      { id: 'hb2', name: 'Qlazok', desc: '2 ədəd, gözlü yumurta', price: 2, img: 'images/menu-hot-breakfast.jpg' },
-      { id: 'hb3', name: 'Sosis yumurta', desc: '2 ədəd, sosisli yumurta', price: 4, img: 'images/menu-hot-breakfast.jpg' },
-      { id: 'hb4', name: 'Sucuqla yumurta', desc: 'Sucuqlu yumurta', price: 6, img: 'images/menu-hot-breakfast.jpg' },
-      { id: 'hb5', name: 'Omlet', desc: 'Klassik yumurta omleti', price: 4, img: 'images/menu-hot-breakfast.jpg' },
-      { id: 'hb6', name: 'Çılbır', desc: 'Yoğurtlu qaynadılmış yumurta, yağ, dərəotu', price: 6, img: 'images/menu-hot-breakfast.jpg' },
-      { id: 'hb7', name: 'Waffle balı, kərə yağı, nutella ilə', desc: 'Belçika waffeli, bal, kərə yağı, nutella', price: 30, img: 'images/menu-hot-breakfast.jpg' },
+      { id: 'hb1', name: 'Kükü', desc: 'Ənənəvi Azərbaycan kükü yumurtası', price: 5, img: 'images/dolma.jpg' },
+      { id: 'hb2', name: 'Qlazok', desc: '2 ədəd, gözlü yumurta', price: 2, img: 'images/dolma.jpg' },
+      { id: 'hb3', name: 'Sosis yumurta', desc: '2 ədəd, sosisli yumurta', price: 4, img: 'images/dolma.jpg' },
+      { id: 'hb4', name: 'Sucuqla yumurta', desc: 'Sucuqlu yumurta', price: 6, img: 'images/dolma.jpg' },
+      { id: 'hb5', name: 'Omlet', desc: 'Klassik yumurta omleti', price: 4, img: 'images/dolma.jpg' },
+      { id: 'hb6', name: 'Çılbır', desc: 'Yoğurtlu qaynadılmış yumurta, yağ, dərəotu', price: 6, img: 'images/dolma.jpg' },
+      { id: 'hb7', name: 'Waffle balı, kərə yağı, nutella ilə', desc: 'Belçika waffeli, bal, kərə yağı, nutella', price: 30, img: 'images/dolma.jpg' },
     ]
   },
   {
@@ -53,14 +53,14 @@ const menuData = [
     emoji: '🫙',
     image: 'images/menu-cold-appetizers.jpg',
     items: [
-      { id: 'ca1', name: 'Limon', desc: 'Kəsilmiş limon', price: 2, img: 'images/menu-cold-appetizers.jpg' },
-      { id: 'ca2', name: 'Göyərti çeşidi', desc: 'Qarışıq təzə göyərti seçkisi', price: 3, img: 'images/menu-cold-appetizers.jpg' },
-      { id: 'ca3', name: 'Siyənək balığı kartof ilə', desc: 'Kartoflu siyənək balığı', price: 12, img: 'images/menu-cold-appetizers.jpg' },
-      { id: 'ca4', name: 'Mal dili xardal ilə', desc: '5 dilim, xardal sousu ilə mal dili', price: 8, img: 'images/menu-cold-appetizers.jpg' },
-      { id: 'ca5', name: 'Pastırma', desc: 'Ənənəvi qurudulmuş pastırma dilimləri', price: 10, img: 'images/menu-cold-appetizers.jpg' },
-      { id: 'ca6', name: 'Xiyar', desc: 'Kəsilmiş təzə xiyar', price: 2, img: 'images/menu-cold-appetizers.jpg' },
-      { id: 'ca7', name: 'Pendir lavaşi (sadə/pendirli)', desc: 'Sadə və ya pendirli lavaş', price: 4, img: 'images/menu-cold-appetizers.jpg' },
-      { id: 'ca8', name: 'Zeytun (yaşıl/qara)', desc: 'Yaşıl və ya qara zeytun çeşidi', price: 3, img: 'images/menu-cold-appetizers.jpg' },
+      { id: 'ca1', name: 'Limon', desc: 'Kəsilmiş limon', price: 2, img: 'images/dolma.jpg' },
+      { id: 'ca2', name: 'Göyərti çeşidi', desc: 'Qarışıq təzə göyərti seçkisi', price: 3, img: 'images/dolma.jpg' },
+      { id: 'ca3', name: 'Siyənək balığı kartof ilə', desc: 'Kartoflu siyənək balığı', price: 12, img: 'images/dolma.jpg' },
+      { id: 'ca4', name: 'Mal dili xardal ilə', desc: '5 dilim, xardal sousu ilə mal dili', price: 8, img: 'images/dolma.jpg' },
+      { id: 'ca5', name: 'Pastırma', desc: 'Ənənəvi qurudulmuş pastırma dilimləri', price: 10, img: 'images/dolma.jpg' },
+      { id: 'ca6', name: 'Xiyar', desc: 'Kəsilmiş təzə xiyar', price: 2, img: 'images/dolma.jpg' },
+      { id: 'ca7', name: 'Pendir lavaşi (sadə/pendirli)', desc: 'Sadə və ya pendirli lavaş', price: 4, img: 'images/dolma.jpg' },
+      { id: 'ca8', name: 'Zeytun (yaşıl/qara)', desc: 'Yaşıl və ya qara zeytun çeşidi', price: 3, img: 'images/dolma.jpg' },
     ]
   },
   {
@@ -69,12 +69,12 @@ const menuData = [
     emoji: '🫕',
     image: 'images/menu-mezeler.jpg',
     items: [
-      { id: 'mz1', name: 'Süzmə', desc: 'Ənənəvi süzmə pendiri, dərəotu ilə', price: 3, img: 'images/menu-mezeler.jpg' },
-      { id: 'mz2', name: 'Şor', desc: 'Local kəsmik pendiri (cottage cheese)', price: 3, img: 'images/menu-mezeler.jpg' },
-      { id: 'mz3', name: 'Babaqanuş', desc: 'Badımcan, tahin, sarımsaq, limon', price: 6, img: 'images/menu-mezeler.jpg' },
-      { id: 'mz4', name: 'Humus', desc: 'Noxud, zeytun yağı, limon şirəsi, paprika, tahin', price: 6, img: 'images/menu-mezeler.jpg' },
-      { id: 'mz5', name: 'Cacıq', desc: 'Xiyar, yoğurt, sarımsaq, dərəotu', price: 5, img: 'images/menu-mezeler.jpg' },
-      { id: 'mz6', name: 'Tomat Salxımı Salatı', desc: 'Pomidor, soğan, bibər, tomat pastası, zeytun yağı', price: 6, img: 'images/menu-salads.jpg' },
+      { id: 'mz1', name: 'Süzmə', desc: 'Ənənəvi süzmə pendiri, dərəotu ilə', price: 3, img: 'images/dolma.jpg' },
+      { id: 'mz2', name: 'Şor', desc: 'Local kəsmik pendiri (cottage cheese)', price: 3, img: 'images/dolma.jpg' },
+      { id: 'mz3', name: 'Babaqanuş', desc: 'Badımcan, tahin, sarımsaq, limon', price: 6, img: 'images/dolma.jpg' },
+      { id: 'mz4', name: 'Humus', desc: 'Noxud, zeytun yağı, limon şirəsi, paprika, tahin', price: 6, img: 'images/dolma.jpg' },
+      { id: 'mz5', name: 'Cacıq', desc: 'Xiyar, yoğurt, sarımsaq, dərəotu', price: 5, img: 'images/dolma.jpg' },
+      { id: 'mz6', name: 'Tomat Salxımı Salatı', desc: 'Pomidor, soğan, bibər, tomat pastası, zeytun yağı', price: 6, img: 'images/dolma.jpg' },
     ]
   },
   {
@@ -83,12 +83,12 @@ const menuData = [
     emoji: '🥗',
     image: 'images/menu-salads.jpg',
     items: [
-      { id: 'sl1', name: 'Mal dili salatı', desc: 'Mal dili, bibər, mayonez', price: 11, img: 'images/menu-salads.jpg' },
-      { id: 'sl2', name: 'Gürcü təzə salatı', desc: 'Pomidor, narşarab, qoz, qırmızı soğan, zeytun yağı', price: 8, img: 'images/menu-salads.jpg' },
-      { id: 'sl3', name: 'Sezar salatı krevet ilə', desc: 'Kahı, parmezan, pomidor, krevet, sezar sousu', price: 12, img: 'images/menu-salads.jpg' },
-      { id: 'sl4', name: 'Sezar salatı toyuq ilə', desc: 'Kahı, parmezan, pomidor, toyuq, sezar sousu', price: 10, img: 'images/menu-salads.jpg' },
-      { id: 'sl5', name: 'Çoban salatı', desc: 'Xiyar, pomidor, bibər, soğan, zeytun yağı', price: 6, img: 'images/menu-salads.jpg' },
-      { id: 'sl6', name: 'Reyhan salatı', desc: 'Dəm süzmə, reyhan, humus, cacıq ilə', price: 12, img: 'images/menu-salads.jpg' },
+      { id: 'sl1', name: 'Mal dili salatı', desc: 'Mal dili, bibər, mayonez', price: 11, img: 'images/dolma.jpg' },
+      { id: 'sl2', name: 'Gürcü təzə salatı', desc: 'Pomidor, narşarab, qoz, qırmızı soğan, zeytun yağı', price: 8, img: 'images/dolma.jpg' },
+      { id: 'sl3', name: 'Sezar salatı krevet ilə', desc: 'Kahı, parmezan, pomidor, krevet, sezar sousu', price: 12, img: 'images/dolma.jpg' },
+      { id: 'sl4', name: 'Sezar salatı toyuq ilə', desc: 'Kahı, parmezan, pomidor, toyuq, sezar sousu', price: 10, img: 'images/dolma.jpg' },
+      { id: 'sl5', name: 'Çoban salatı', desc: 'Xiyar, pomidor, bibər, soğan, zeytun yağı', price: 6, img: 'images/dolma.jpg' },
+      { id: 'sl6', name: 'Reyhan salatı', desc: 'Dəm süzmə, reyhan, humus, cacıq ilə', price: 12, img: 'images/dolma.jpg' },
     ]
   },
   {
@@ -97,12 +97,12 @@ const menuData = [
     emoji: '🍲',
     image: 'images/menu-soups.jpg',
     items: [
-      { id: 'sp1', name: 'Küftə Bozbaş', desc: 'Dana əti, kartof, ət bulyonu', price: 8, img: 'images/menu-soups.jpg' },
-      { id: 'sp2', name: 'Borş', desc: 'Ağ kələm, dana əti, kartof, tomat pastası', price: 7, img: 'images/menu-soups.jpg' },
-      { id: 'sp3', name: 'Quzu Maça Buğlaması', desc: 'Quzu maça, soğan, ət bulyonu, duz', price: 14, img: 'images/menu-soups.jpg' },
-      { id: 'sp4', name: 'Piti', desc: 'Quzu əti, noxud, zəfəran, şabalıd, alça', price: 11, img: 'images/menu-soups.jpg' },
-      { id: 'sp5', name: 'Dovğa', desc: 'Yoğurt, düyü, göyərti, dərəotu şorbası', price: 6, img: 'images/menu-soups.jpg' },
-      { id: 'sp6', name: 'Turşu şorbası', desc: 'Pomidor, turşu çeşidi, dana əti', price: 6, img: 'images/menu-soups.jpg' },
+      { id: 'sp1', name: 'Küftə Bozbaş', desc: 'Dana əti, kartof, ət bulyonu', price: 8, img: 'images/dolma.jpg' },
+      { id: 'sp2', name: 'Borş', desc: 'Ağ kələm, dana əti, kartof, tomat pastası', price: 7, img: 'images/dolma.jpg' },
+      { id: 'sp3', name: 'Quzu Maça Buğlaması', desc: 'Quzu maça, soğan, ət bulyonu, duz', price: 14, img: 'images/dolma.jpg' },
+      { id: 'sp4', name: 'Piti', desc: 'Quzu əti, noxud, zəfəran, şabalıd, alça', price: 11, img: 'images/dolma.jpg' },
+      { id: 'sp5', name: 'Dovğa', desc: 'Yoğurt, düyü, göyərti, dərəotu şorbası', price: 6, img: 'images/dolma.jpg' },
+      { id: 'sp6', name: 'Turşu şorbası', desc: 'Pomidor, turşu çeşidi, dana əti', price: 6, img: 'images/dolma.jpg' },
     ]
   },
   {
@@ -111,10 +111,10 @@ const menuData = [
     emoji: '🐟',
     image: 'images/menu-hero.jpg',
     items: [
-      { id: 'fi1', name: 'Nərə balığı', desc: 'Buxarda bişirilmiş nərə balığı, limon, göyərti', price: 35, img: 'images/menu-hero.jpg' },
-      { id: 'fi2', name: 'Siyənək balığı', desc: 'Kartof ilə siyənək balığı', price: 18, img: 'images/menu-cold-appetizers.jpg' },
-      { id: 'fi3', name: 'Qızardılmış balıq', desc: 'Limon sousu ilə qızardılmış balıq', price: 22, img: 'images/menu-hero.jpg' },
-      { id: 'fi4', name: 'Balıq şiş', desc: 'Soğan, limon, göyərti ilə balıq kabab', price: 28, img: 'images/menu-hero.jpg' },
+      { id: 'fi1', name: 'Nərə balığı', desc: 'Buxarda bişirilmiş nərə balığı, limon, göyərti', price: 35, img: 'images/dolma.jpg' },
+      { id: 'fi2', name: 'Siyənək balığı', desc: 'Kartof ilə siyənək balığı', price: 18, img: 'images/dolma.jpg' },
+      { id: 'fi3', name: 'Qızardılmış balıq', desc: 'Limon sousu ilə qızardılmış balıq', price: 22, img: 'images/dolma.jpg' },
+      { id: 'fi4', name: 'Balıq şiş', desc: 'Soğan, limon, göyərti ilə balıq kabab', price: 28, img: 'images/dolma.jpg' },
     ]
   },
   {
@@ -123,14 +123,14 @@ const menuData = [
     emoji: '🥩',
     image: 'images/menu-hero.jpg',
     items: [
-      { id: 'mn1', name: 'Lülə kabab', desc: 'Dana qiyməsi, soğan, göyərti, lavaş ilə', price: 16, img: 'images/menu-hero.jpg' },
-      { id: 'mn2', name: 'Tava kabab', desc: 'Tavada bişirilmiş kabab, soğan, pomidor', price: 18, img: 'images/menu-hero.jpg' },
-      { id: 'mn3', name: 'Dolma', desc: 'Üzüm yarpaqlı ət dolması, yoğurt ilə', price: 14, img: 'images/menu-hero.jpg' },
-      { id: 'mn4', name: 'Çığırtma', desc: 'Toyuq, yumurta, qatıq, soğan', price: 15, img: 'images/menu-hot-breakfast.jpg' },
-      { id: 'mn5', name: 'Plov (adi)', desc: 'Azərbaycan ənənəvi plovu, qazıma, qazmaq ilə', price: 12, img: 'images/menu-hero.jpg' },
-      { id: 'mn6', name: 'Plov (ətli)', desc: 'Ətli Azərbaycan plovu, xurma, kişmiş ilə', price: 18, img: 'images/menu-hero.jpg' },
-      { id: 'mn7', name: 'Quzu budu', desc: 'Fırında bişirilmiş quzu budu, kartof, göyərti', price: 32, img: 'images/menu-hero.jpg' },
-      { id: 'mn8', name: 'Hamburger', desc: 'Dana əti kotleti, pendir, pomidor, kahı, sous', price: 14, img: 'images/menu-hero.jpg' },
+      { id: 'mn1', name: 'Lülə kabab', desc: 'Dana qiyməsi, soğan, göyərti, lavaş ilə', price: 16, img: 'images/dolma.jpg' },
+      { id: 'mn2', name: 'Tava kabab', desc: 'Tavada bişirilmiş kabab, soğan, pomidor', price: 18, img: 'images/dolma.jpg' },
+      { id: 'mn3', name: 'Dolma', desc: 'Üzüm yarpaqlı ət dolması, yoğurt ilə', price: 14, img: 'images/dolma.jpg' },
+      { id: 'mn4', name: 'Çığırtma', desc: 'Toyuq, yumurta, qatıq, soğan', price: 15, img: 'images/dolma.jpg' },
+      { id: 'mn5', name: 'Plov (adi)', desc: 'Azərbaycan ənənəvi plovu, qazıma, qazmaq ilə', price: 12, img: 'images/dolma.jpg' },
+      { id: 'mn6', name: 'Plov (ətli)', desc: 'Ətli Azərbaycan plovu, xurma, kişmiş ilə', price: 18, img: 'images/dolma.jpg' },
+      { id: 'mn7', name: 'Quzu budu', desc: 'Fırında bişirilmiş quzu budu, kartof, göyərti', price: 32, img: 'images/dolma.jpg' },
+      { id: 'mn8', name: 'Hamburger', desc: 'Dana əti kotleti, pendir, pomidor, kahı, sous', price: 14, img: 'images/dolma.jpg' },
     ]
   },
   {
@@ -139,14 +139,14 @@ const menuData = [
     emoji: '🍵',
     image: 'images/gallery1.jpg',
     items: [
-      { id: 'dr1', name: 'Azərbaycan çayı', desc: 'Ənənəvi Azərbaycan siyah çayı, qənd ilə', price: 2, img: 'images/gallery1.jpg' },
-      { id: 'dr2', name: 'Türk qəhvəsi', desc: 'Ənənəvi türk qəhvəsi', price: 4, img: 'images/gallery1.jpg' },
-      { id: 'dr3', name: 'Espresso', desc: 'İtalyan espresso', price: 3, img: 'images/gallery1.jpg' },
-      { id: 'dr4', name: 'Kapuçino', desc: 'Kapuçino qəhvəsi, süd köpüyü', price: 5, img: 'images/gallery1.jpg' },
-      { id: 'dr5', name: 'Latte', desc: 'Sütlü qəhvə latesi', price: 5, img: 'images/gallery1.jpg' },
-      { id: 'dr6', name: 'Ayran', desc: 'Təzə hazırlanmış ayran', price: 3, img: 'images/gallery1.jpg' },
-      { id: 'dr7', name: 'Limonad', desc: 'Ev limonadı – limon, nane, şəkər', price: 4, img: 'images/gallery1.jpg' },
-      { id: 'dr8', name: 'Təbii şirə', desc: 'Narıncı, alma, nar şirəsi', price: 5, img: 'images/gallery1.jpg' },
+      { id: 'dr1', name: 'Azərbaycan çayı', desc: 'Ənənəvi Azərbaycan siyah çayı, qənd ilə', price: 2, img: 'images/dolma.jpg' },
+      { id: 'dr2', name: 'Türk qəhvəsi', desc: 'Ənənəvi türk qəhvəsi', price: 4, img: 'images/dolma.jpg' },
+      { id: 'dr3', name: 'Espresso', desc: 'İtalyan espresso', price: 3, img: 'images/dolma.jpg' },
+      { id: 'dr4', name: 'Kapuçino', desc: 'Kapuçino qəhvəsi, süd köpüyü', price: 5, img: 'images/dolma.jpg' },
+      { id: 'dr5', name: 'Latte', desc: 'Sütlü qəhvə latesi', price: 5, img: 'images/dolma.jpg' },
+      { id: 'dr6', name: 'Ayran', desc: 'Təzə hazırlanmış ayran', price: 3, img: 'images/dolma.jpg' },
+      { id: 'dr7', name: 'Limonad', desc: 'Ev limonadı – limon, nane, şəkər', price: 4, img: 'images/dolma.jpg' },
+      { id: 'dr8', name: 'Təbii şirə', desc: 'Narıncı, alma, nar şirəsi', price: 5, img: 'images/dolma.jpg' },
     ]
   },
   {
@@ -155,12 +155,12 @@ const menuData = [
     emoji: '🍮',
     image: 'images/menu-breakfast.jpg',
     items: [
-      { id: 'ds1', name: 'Baklava', desc: 'Ənənəvi Azərbaycan baklavası, bal, qoz', price: 8, img: 'images/menu-breakfast.jpg' },
-      { id: 'ds2', name: 'Şəkərbura', desc: 'Ənənəvi şəkərbura, badam, hil', price: 6, img: 'images/menu-breakfast.jpg' },
-      { id: 'ds3', name: 'Paxlava', desc: 'Xəmir, qoz, bal ilə hazırlanmış paxlava', price: 7, img: 'images/menu-breakfast.jpg' },
-      { id: 'ds4', name: 'Dondurma', desc: 'Ev hazırlanması dondurma, 2 top', price: 5, img: 'images/menu-breakfast.jpg' },
-      { id: 'ds5', name: 'Tiramisu', desc: 'Klassik italyan tiramisu', price: 10, img: 'images/menu-breakfast.jpg' },
-      { id: 'ds6', name: 'Çokoladlı kek', desc: 'İsti şokolad kek, dondurma ilə', price: 9, img: 'images/menu-breakfast.jpg' },
+      { id: 'ds1', name: 'Baklava', desc: 'Ənənəvi Azərbaycan baklavası, bal, qoz', price: 8, img: 'images/dolma.jpg' },
+      { id: 'ds2', name: 'Şəkərbura', desc: 'Ənənəvi şəkərbura, badam, hil', price: 6, img: 'images/dolma.jpg' },
+      { id: 'ds3', name: 'Paxlava', desc: 'Xəmir, qoz, bal ilə hazırlanmış paxlava', price: 7, img: 'images/dolma.jpg' },
+      { id: 'ds4', name: 'Dondurma', desc: 'Ev hazırlanması dondurma, 2 top', price: 5, img: 'images/dolma.jpg' },
+      { id: 'ds5', name: 'Tiramisu', desc: 'Klassik italyan tiramisu', price: 10, img: 'images/dolma.jpg' },
+      { id: 'ds6', name: 'Çokoladlı kek', desc: 'İsti şokolad kek, dondurma ilə', price: 9, img: 'images/dolma.jpg' },
     ]
   }
 ];
@@ -368,7 +368,7 @@ function showView(viewName) {
     window.scrollTo({ top: savedPos, behavior: 'instant' });
 
     // Init view content
-    if (viewName === 'menu') initMenu();
+    if (viewName === 'menu') { currentMenuCat = menuData[0].id; initMenu(); }
     if (viewName === 'faq') initFaq();
     if (viewName === 'vacancies') initVacancies();
   }
@@ -426,26 +426,45 @@ window.addEventListener('scroll', () => {
 /* =========================================
    MENU
    ========================================= */
+let currentMenuCat = null;
+
 function initMenu() {
-  renderMenu('all');
+  // Default: first category
+  const firstCat = menuData[0];
+  if (!currentMenuCat) {
+    currentMenuCat = firstCat.id;
+  }
+  renderMenuCategory(currentMenuCat);
+  // Mark correct tab as active
+  const tabs = document.querySelectorAll('.tab-btn');
+  tabs.forEach(t => t.classList.remove('active'));
+  // find and activate the matching tab by checking data or order
+  tabs.forEach(t => {
+    if (t.getAttribute('onclick') && t.getAttribute('onclick').includes("'" + currentMenuCat + "'")) {
+      t.classList.add('active');
+    }
+  });
+  if (!document.querySelector('.tab-btn.active') && tabs.length > 0) {
+    tabs[0].classList.add('active');
+  }
 }
 
-function renderMenu(filter) {
+function renderMenuCategory(catId) {
   const container = document.getElementById('menuContent');
   let html = '';
-
   menuData.forEach(cat => {
-    const show = filter === 'all' || filter === cat.id;
-    html += `<section class="menu-category" data-cat="${cat.id}" ${!show ? 'data-hidden="true"' : ''}>`;
-    html += `<h2 class="category-title"><span>${cat.emoji}</span> ${cat.title}</h2>`;
-    html += `<div class="menu-grid">`;
-    cat.items.forEach(item => {
-      html += buildMenuItemHTML(item, cat.title);
-    });
-    html += `</div></section>`;
+    if (cat.id === catId) {
+      html += `<section class="menu-category" data-cat="${cat.id}">`;
+      html += `<h2 class="category-title"><span>${cat.emoji}</span> ${cat.title}</h2>`;
+      html += `<div class="menu-grid">`;
+      cat.items.forEach(item => {
+        html += buildMenuItemHTML(item, cat.title);
+      });
+      html += `</div></section>`;
+    }
   });
-
   container.innerHTML = html;
+  window.scrollTo({ top: 0, behavior: 'instant' });
 }
 
 function buildMenuItemHTML(item, catTitle) {
@@ -470,13 +489,8 @@ function filterMenu(catId, btn) {
   // Update tab buttons
   document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
   btn.classList.add('active');
-
-  // Show/hide categories
-  document.querySelectorAll('.menu-category').forEach(cat => {
-    const show = catId === 'all' || cat.dataset.cat === catId;
-    cat.dataset.hidden = show ? 'false' : 'true';
-    cat.style.display = show ? '' : 'none';
-  });
+  currentMenuCat = catId;
+  renderMenuCategory(catId);
 }
 
 /* =========================================
