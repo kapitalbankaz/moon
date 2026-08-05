@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>Moon Restaurant – Köhnə Şəhər</title>
+  <meta name="description" content="Moon Restaurant – Bakının Köhnə Şəhərində ən gözəl restoran. Ləzzətli Azərbaycan mətbəxi." />
+  <link rel="icon" href="images/logo.png" type="image/png" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <button class="nav-logo-btn" onclick="showView('home')" aria-label="Ana səhifə">
+      <img src="images/logo.png" alt="Moon Restaurant Logo" class="nav-logo" />
+    </button>
+    <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menü">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><button onclick="showView('home'); closeMenu()">Ana Səhifə</button></li>
+      <li><button onclick="showView('menu'); closeMenu()">Menyu</button></li>
+      <li><button onclick="showView('gallery'); closeMenu()">Qalerya</button></li>
+      <li><button onclick="showView('reservation'); closeMenu()">Rezervasiya</button></li>
+      <li><button onclick="showView('faq'); closeMenu()">FAQ</button></li>
+      <li><button onclick="showView('vacancies'); closeMenu()">Vakansiyalar</button></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ===== HOME VIEW ===== -->
+<div id="view-home" class="view active">
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <img src="images/logo.png" alt="Moon Restaurant" class="hero-logo" />
+      <p class="hero-tagline">Köhnə Şəhərin Ruhu, Müasir Dadı</p>
+      <div class="hero-btns">
+        <button class="btn-primary" onclick="showView('reservation')">Rezervasiya Et</button>
+        <button class="btn-outline" onclick="showView('menu')">Menyuya Bax</button>
+      </div>
+    </div>
+    <div class="hero-scroll" onclick="scrollToSection('about')">
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-badge">Haqqımızda</div>
+      <h2 class="section-title">Moon Restaurant</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>Moon Restaurant – Bakının tarixi Köhnə Şəhər mərkəzində yerləşən, özünəməxsus atmosferi və ürəkaçan mənzərəsi ilə seçilən bir məkandır. Şəhərin sürətli ritminə baxmayaraq, burada sizi sakitlik, istilik və ev rahatlığı qarşılayır.</p>
+          <p>Biz Azərbaycan mətbəxinin zəngin ənənələrini müasir kulinariya texnikası ilə birləşdirərək hər qonağa unudulmaz bir dadlanma təcrübəsi yaşadırıq. Hər yeməyimiz təzə, keyfiyyətli ingrediyentlərdən hazırlanır.</p>
+          <p>Əlamətdar görüşlər, ailə süfrəsi, dostlarla anlar – Moon Restaurant hər xüsusi anda yanınızdadır.</p>
+          <div class="about-stats">
+            <div class="stat"><span class="stat-number">5+</span><span class="stat-label">İl Təcrübə</span></div>
+            <div class="stat"><span class="stat-number">200+</span><span class="stat-label">Menyu Elementi</span></div>
+            <div class="stat"><span class="stat-number">10K+</span><span class="stat-label">Məmnun Qonaq</span></div>
+          </div>
+        </div>
+        <div class="about-image">
+          <img src="images/gallery1.jpg" alt="Moon Restaurant Mənzərəsi" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Working Hours -->
+  <section class="section section-dark" id="hours">
+    <div class="container">
+      <div class="section-badge light">İş Saatları</div>
+      <h2 class="section-title light">Bizi Ziyarət Edin</h2>
+      <div class="hours-grid">
+        <div class="hours-card">
+          <div class="hours-icon">☀️</div>
+          <h3>Səhər Yeməyi</h3>
+          <p class="hours-time">08:00 – 12:00</p>
+          <p class="hours-days">Həftənin hər günü</p>
+        </div>
+        <div class="hours-card featured">
+          <div class="hours-icon">🍽️</div>
+          <h3>Nahar & Şam</h3>
+          <p class="hours-time">12:00 – 23:00</p>
+          <p class="hours-days">Həftənin hər günü</p>
+        </div>
+        <div class="hours-card">
+          <div class="hours-icon">🌙</div>
+          <h3>Axşam Saatları</h3>
+          <p class="hours-time">19:00 – 23:00</p>
+          <p class="hours-days">Cümə – Bazar</p>
+        </div>
+      </div>
+      <div class="hours-note">
+        <span>📍</span> Biz bütün bayram günlərində də açığıq
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-badge">Əlaqə</div>
+      <h2 class="section-title">Bizimlə Əlaqə</h2>
+      <div class="contact-grid">
+        <a class="contact-card" href="https://wa.me/994559406018" target="_blank" rel="noopener">
+          <div class="contact-icon whatsapp">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </div>
+          <div class="contact-info">
+            <h3>WhatsApp</h3>
+            <p>+994 55 940 60 18</p>
+            <span class="contact-action">Mesaj Göndər →</span>
+          </div>
+        </a>
+
+        <a class="contact-card" href="https://www.instagram.com/moonoldcity/" target="_blank" rel="noopener">
+          <div class="contact-icon instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </div>
+          <div class="contact-info">
+            <h3>Instagram</h3>
+            <p>@moonoldcity</p>
+            <span class="contact-action">İzlə →</span>
+          </div>
+        </a>
+
+        <a class="contact-card" href="https://www.google.com/maps/place/Bak%C4%B1/@40.3947365,49.6898016,32622m/data=!3m2!1e3!4b1!4m6!3m5!1s0x40307d6bd6211cf9:0x343f6b5e7ae56c6b!8m2!3d40.4092617!4d49.8670924!16zL20vMDFnZjU?entry=ttu&g_ep=EgoyMDI2MDcyOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">
+          <div class="contact-icon maps">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          </div>
+          <div class="contact-info">
+            <h3>Ünvan</h3>
+            <p>Köhnə Şəhər, Bakı</p>
+            <span class="contact-action">Xəritədə Aç →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /view-home -->
+
+<!-- ===== MENU VIEW ===== -->
+<div id="view-menu" class="view">
+  <div class="view-header">
+    <button class="back-btn" onclick="goBack()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"></polyline></svg>
+      Geri
+    </button>
+    <h1>Menyu</h1>
+    <button class="cart-btn" onclick="toggleCart()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+  </div>
+
+  <!-- Category Tabs -->
+  <div class="menu-tabs-wrapper">
+    <div class="menu-tabs" id="menuTabs">
+      <button class="tab-btn active" onclick="filterMenu('all', this)">Hamısı</button>
+      <button class="tab-btn" onclick="filterMenu('breakfast', this)">Səhər Yeməyi</button>
+      <button class="tab-btn" onclick="filterMenu('hot-breakfast', this)">İsti Səhər</button>
+      <button class="tab-btn" onclick="filterMenu('cold-app', this)">Soyuq Q.</button>
+      <button class="tab-btn" onclick="filterMenu('mezeler', this)">Məzələr</button>
+      <button class="tab-btn" onclick="filterMenu('salads', this)">Salatlar</button>
+      <button class="tab-btn" onclick="filterMenu('soups', this)">Şorbalar</button>
+      <button class="tab-btn" onclick="filterMenu('fish', this)">Balıqlar</button>
+      <button class="tab-btn" onclick="filterMenu('mains', this)">İsti Yeməklər</button>
+      <button class="tab-btn" onclick="filterMenu('drinks', this)">İçkilər</button>
+      <button class="tab-btn" onclick="filterMenu('desserts', this)">Şirniyyat</button>
+    </div>
+  </div>
+
+  <div class="menu-content" id="menuContent">
+    <!-- Populated by JS -->
+  </div>
+</div><!-- /view-menu -->
+
+<!-- ===== GALLERY VIEW ===== -->
+<div id="view-gallery" class="view">
+  <div class="view-header">
+    <button class="back-btn" onclick="goBack()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"></polyline></svg>
+      Geri
+    </button>
+    <h1>Qalerya</h1>
+    <div></div>
+  </div>
+  <div class="gallery-content">
+    <div class="gallery-grid">
+      <div class="gallery-item" onclick="openLightbox('images/gallery1.jpg', 'Baku mənzərəsi ilə səhər yeməyi süfrəsi')">
+        <img src="images/gallery1.jpg" alt="Moon Restaurant mənzərəsi" loading="lazy" />
+        <div class="gallery-overlay"><span>Böyüt</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox('images/menu-hero.jpg', 'Ənənəvi Dolma')">
+        <img src="images/menu-hero.jpg" alt="Ənənəvi Dolma" loading="lazy" />
+        <div class="gallery-overlay"><span>Böyüt</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox('images/menu-breakfast.jpg', 'Səhər Yeməyi Seçimləri')">
+        <img src="images/menu-breakfast.jpg" alt="Səhər yeməyi" loading="lazy" />
+        <div class="gallery-overlay"><span>Böyüt</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox('images/menu-soups.jpg', 'Şorbalar')">
+        <img src="images/menu-soups.jpg" alt="Şorbalar" loading="lazy" />
+        <div class="gallery-overlay"><span>Böyüt</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox('images/menu-salads.jpg', 'Salatlar')">
+        <img src="images/menu-salads.jpg" alt="Salatlar" loading="lazy" />
+        <div class="gallery-overlay"><span>Böyüt</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox('images/menu-mezeler.jpg', 'Məzələr')">
+        <img src="images/menu-mezeler.jpg" alt="Məzələr" loading="lazy" />
+        <div class="gallery-overlay"><span>Böyüt</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== RESERVATION VIEW ===== -->
+<div id="view-reservation" class="view">
+  <div class="view-header">
+    <button class="back-btn" onclick="goBack()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"></polyline></svg>
+      Geri
+    </button>
+    <h1>Rezervasiya</h1>
+    <div></div>
+  </div>
+  <div class="form-content">
+    <div class="form-hero">
+      <div class="form-hero-text">
+        <h2>Masanızı Rezerv Edin</h2>
+        <p>Xüsusi günlər üçün əvvəlcədən yer ayırtmaq üçün formu doldurun. Qısa müddətdə sizinlə əlaqə saxlayacağıq.</p>
+      </div>
+    </div>
+    <form class="reservation-form" onsubmit="submitReservation(event)">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="res-name">Ad Soyad *</label>
+          <input type="text" id="res-name" placeholder="Adınızı daxil edin" required />
+        </div>
+        <div class="form-group">
+          <label for="res-phone">Telefon Nömrəsi *</label>
+          <input type="tel" id="res-phone" placeholder="+994 XX XXX XX XX" required />
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="res-date">Tarix *</label>
+          <input type="date" id="res-date" required />
+        </div>
+        <div class="form-group">
+          <label for="res-time">Saat *</label>
+          <select id="res-time" required>
+            <option value="">Saat seçin</option>
+            <option>08:00</option><option>09:00</option><option>10:00</option>
+            <option>11:00</option><option>12:00</option><option>13:00</option>
+            <option>14:00</option><option>15:00</option><option>16:00</option>
+            <option>17:00</option><option>18:00</option><option>19:00</option>
+            <option>20:00</option><option>21:00</option><option>22:00</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="res-guests">Qonaq Sayı *</label>
+          <select id="res-guests" required>
+            <option value="">Seçin</option>
+            <option>1</option><option>2</option><option>3</option><option>4</option>
+            <option>5</option><option>6</option><option>7</option><option>8+</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="res-occasion">Məqsəd</label>
+          <select id="res-occasion">
+            <option value="">Seçin (isteğe bağlı)</option>
+            <option>Ad günü</option>
+            <option>Toy məclisi</option>
+            <option>İş görüşü</option>
+            <option>Ailə şam yeməyi</option>
+            <option>Digər</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="res-note">Əlavə Qeyd</label>
+        <textarea id="res-note" rows="3" placeholder="Xüsusi istək və ya qeydləriniz..."></textarea>
+      </div>
+      <button type="submit" class="btn-primary full-width">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        WhatsApp ilə Rezervasiya Et
+      </button>
+    </form>
+  </div>
+</div>
+
+<!-- ===== FAQ VIEW ===== -->
+<div id="view-faq" class="view">
+  <div class="view-header">
+    <button class="back-btn" onclick="goBack()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"></polyline></svg>
+      Geri
+    </button>
+    <h1>Tez-tez soruşulan suallar</h1>
+    <div></div>
+  </div>
+  <div class="faq-content">
+    <div class="faq-list" id="faqList"></div>
+  </div>
+</div>
+
+<!-- ===== VACANCIES VIEW ===== -->
+<div id="view-vacancies" class="view">
+  <div class="view-header">
+    <button class="back-btn" onclick="goBack()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"></polyline></svg>
+      Geri
+    </button>
+    <h1>Vakansiyalar</h1>
+    <div></div>
+  </div>
+  <div class="vacancies-content">
+    <div class="vacancies-intro">
+      <p>Moon Restaurant ailəsinin bir üzvü olmaq istəyirsiniz? Aşağıdakı açıq vəzifələrə baxa bilərsiniz.</p>
+    </div>
+    <div class="vacancies-grid" id="vacanciesGrid"></div>
+  </div>
+</div>
+
+<!-- ===== CART PANEL ===== -->
+<div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+<div class="cart-panel" id="cartPanel">
+  <div class="cart-header">
+    <h2>Səbət</h2>
+    <button class="cart-close" onclick="toggleCart()">✕</button>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <div class="cart-empty">Səbət boşdur</div>
+  </div>
+  <div class="cart-footer" id="cartFooter" style="display:none">
+    <div class="cart-total">
+      <span>Cəmi:</span>
+      <span id="cartTotal">0 ₼</span>
+    </div>
+    <button class="btn-primary full-width" onclick="orderViaWhatsApp()">
+      <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Sifariş Ver (WhatsApp)
+    </button>
+  </div>
+</div>
+
+<!-- ===== LIGHTBOX ===== -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+  <img id="lightboxImg" src="" alt="" />
+  <p id="lightboxCaption"></p>
+</div>
+
+<!-- ===== PRODUCT MODAL ===== -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModal()"></div>
+<div class="product-modal" id="productModal">
+  <button class="modal-close" onclick="closeModal()">✕</button>
+  <div class="modal-img-wrap">
+    <img id="modalImg" src="" alt="" />
+  </div>
+  <div class="modal-body">
+    <div class="modal-category" id="modalCategory"></div>
+    <h2 id="modalName"></h2>
+    <p id="modalDesc"></p>
+    <div class="modal-price" id="modalPrice"></div>
+    <div class="modal-actions">
+      <button class="btn-primary" id="modalAddBtn" onclick="addFromModal()">
+        + Səbətə Əlavə Et
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ===== VACANCY MODAL ===== -->
+<div class="modal-overlay" id="vacModalOverlay" onclick="closeVacModal()"></div>
+<div class="vacancy-modal" id="vacancyModal">
+  <button class="modal-close" onclick="closeVacModal()">✕</button>
+  <div class="vac-modal-body">
+    <div class="vac-icon" id="vacIcon"></div>
+    <h2 id="vacTitle"></h2>
+    <div class="vac-tags" id="vacTags"></div>
+    <p id="vacDesc"></p>
+    <h3>Tələblər:</h3>
+    <ul id="vacReqs"></ul>
+    <h3>Təklif edirik:</h3>
+    <ul id="vacOffers"></ul>
+    <button class="btn-primary full-width" onclick="applyVacancy()">
+      <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Müraciət Et (WhatsApp)
+    </button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
